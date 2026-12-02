@@ -13,7 +13,7 @@ Turn the existing text-heavy profile into a concise, English-language product po
 
 ## Visual Direction
 
-- Dark, restrained, editorial presentation.
+- Light, restrained, editorial presentation.
 - Blue-violet accent.
 - No animation, generic skill wall, or GitHub statistics widget.
 - No third-party dynamic image service.

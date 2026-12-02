@@ -1,6 +1,6 @@
 # GitHub Profile Redesign Plan
 
-1. Add a self-contained SVG banner with a dark editorial visual system.
+1. Add a self-contained SVG banner with a light editorial visual system.
 2. Rewrite the profile README in English.
 3. Present four featured products in a 2 × 2 HTML table with direct action links.
 4. Validate SVG syntax, public links, file size, and rendered GitHub output.
