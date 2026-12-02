@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yaki Wang — AI Product Manager and Product Builder</title>
+  <desc id="desc">A dark editorial banner with Yaki Wang's name, product role, and a discover, define, build, ship workflow.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080a0f" />
+      <stop offset="0.58" stop-color="#101522" />
+      <stop offset="1" stop-color="#17132b" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#63a7ff" />
+      <stop offset="1" stop-color="#a78bfa" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#7c6cff" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" />
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#background)" />
+  <rect width="1200" height="360" rx="24" fill="url(#grid)" />
+  <circle cx="1010" cy="78" r="230" fill="url(#glow)" filter="url(#softGlow)" />
+  <path d="M0 312C242 261 389 351 625 302C854 255 1010 274 1200 222V360H0Z" fill="#6e62ff" opacity="0.055" />
+
+  <g font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text x="72" y="86" fill="#8ea3c7" font-size="15" font-weight="600" letter-spacing="4">AI PRODUCT MANAGER · PRODUCT BUILDER</text>
+    <text x="68" y="174" fill="#f7f8fb" font-size="76" font-weight="720" letter-spacing="-3">YAKI WANG</text>
+    <rect x="72" y="206" width="82" height="4" rx="2" fill="url(#accent)" />
+    <text x="72" y="253" fill="#bac4d6" font-size="24" font-weight="400">Turning real needs into useful products.</text>
+    <text x="72" y="302" fill="#71809a" font-size="13" font-weight="600" letter-spacing="3">DISCOVER  /  DEFINE  /  BUILD  /  SHIP</text>
+  </g>
+
+  <g transform="translate(700 86)" font-family="Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <path d="M44 42H130M172 42H258M300 42H386" fill="none" stroke="#72809b" stroke-opacity="0.48" stroke-width="2" stroke-dasharray="5 7" />
+    <circle cx="44" cy="42" r="42" fill="#121927" stroke="#63a7ff" stroke-width="2" />
+    <circle cx="172" cy="42" r="42" fill="#141828" stroke="#798fff" stroke-width="2" />
+    <circle cx="300" cy="42" r="42" fill="#18172b" stroke="#8e82fb" stroke-width="2" />
+    <circle cx="428" cy="42" r="42" fill="#1b172d" stroke="#a78bfa" stroke-width="2" />
+    <text x="44" y="48" text-anchor="middle" fill="#f4f6fb" font-size="17" font-weight="700">01</text>
+    <text x="172" y="48" text-anchor="middle" fill="#f4f6fb" font-size="17" font-weight="700">02</text>
+    <text x="300" y="48" text-anchor="middle" fill="#f4f6fb" font-size="17" font-weight="700">03</text>
+    <text x="428" y="48" text-anchor="middle" fill="#f4f6fb" font-size="17" font-weight="700">04</text>
+    <text x="44" y="112" text-anchor="middle" fill="#8794aa" font-size="11" font-weight="600" letter-spacing="1.5">DISCOVER</text>
+    <text x="172" y="112" text-anchor="middle" fill="#8794aa" font-size="11" font-weight="600" letter-spacing="1.5">DEFINE</text>
+    <text x="300" y="112" text-anchor="middle" fill="#8794aa" font-size="11" font-weight="600" letter-spacing="1.5">BUILD</text>
+    <text x="428" y="112" text-anchor="middle" fill="#8794aa" font-size="11" font-weight="600" letter-spacing="1.5">SHIP</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2" />
+</svg>
